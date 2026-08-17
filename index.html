@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Ed | Filipino 3 — Wikang Pambansa, Pahalagahan Natin!</title>
+  <meta name="description" content="Interactive Filipino 3 learning hub by Teacher Ed: Wikang Pambansa, Pahalagahan Natin!">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="confetti"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">TE</div>
+    <div><strong>TEACHER ED</strong><span>Filipino 3 • Learning Explorer</span></div>
+  </div>
+  <button class="menu-btn" id="menuBtn" aria-label="Buksan ang menu">☰</button>
+  <nav id="mainNav">
+    <button data-go="home">Home</button>
+    <button data-go="explore">Tuklasin</button>
+    <button data-go="wika">Wika Lab</button>
+    <button data-go="teksto">Teksto</button>
+    <button data-go="challenge">Hamón</button>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-orb orb1"></div><div class="hero-orb orb2"></div>
+  <div class="hero-content">
+    <div class="eyebrow">FILIPINO 3 • MABUHAY, WIKANG FILIPINO!</div>
+    <h1>Wikang Pambansa,<br><span>Pahalagahan Natin!</span></h1>
+    <p class="hero-sub">Isang interactive na paglalakbay kung saan <b>ikaw ang tagapagtuklas</b> ng mga salita, ideya, at impormasyong mahalaga sa ating bansa.</p>
+    <div class="hero-actions">
+      <button class="primary" data-go="explore">Simulan ang Misyon →</button>
+      <button class="ghost" id="quickBtn">Ano ang matututuhan ko?</button>
+    </div>
+    <div class="stats">
+      <div><b>4</b><small>Learning Zones</small></div>
+      <div><b>3</b><small>Language Skills</small></div>
+      <div><b>8</b><small>Final Challenges</small></div>
+    </div>
+  </div>
+  <div class="hero-card">
+    <div class="floating-card c1">📖 <b>Teksto</b><small>Basahin • Unawain</small></div>
+    <div class="floating-card c2">🔎 <b>Salita</b><small>Tuklasin • Ihambing</small></div>
+    <div class="floating-card c3">🇵🇭 <b>Wikang Pambansa</b><small>Pahalagahan • Gamitin</small></div>
+    <div class="island">🌺</div>
+    <div class="speech">“Ang wika ay tulay ng pagkakaunawaan.”</div>
+  </div>
+</section>
+
+<section class="learning-map section" id="explore">
+  <div class="section-heading">
+    <span class="kicker">MISSION MAP</span>
+    <h2>Ikaw ang Explorer!</h2>
+    <p>Piliin ang isang misyon. Hindi kailangang sabay-sabay—<b>tuklasin muna, saka subukan.</b></p>
+  </div>
+  <div class="mission-grid">
+    <article class="mission" data-go="wika">
+      <span class="mission-no">01</span><div class="icon">🔤</div>
+      <h3>Wika Lab</h3><p>Pandiwa, magkasingkahulugan at magkasalungat.</p><button>Pasukin →</button>
+    </article>
+    <article class="mission" data-go="teksto">
+      <span class="mission-no">02</span><div class="icon">🧠</div>
+      <h3>Teksto Detective</h3><p>Impormatibong teksto, talastas, babala, ulat-panahon at ulat-pangkalikasan.</p><button>Magsiyasat →</button>
+    </article>
+    <article class="mission" data-go="info">
+      <span class="mission-no">03</span><div class="icon">🎯</div>
+      <h3>Idea Hunter</h3><p>Hanapin ang paksa, pangunahing ideya at sumusuportang ideya.</p><button>Tuklasin →</button>
+    </article>
+    <article class="mission" data-go="challenge">
+      <span class="mission-no">04</span><div class="icon">🏆</div>
+      <h3>Final Hamón</h3><p>Subukan kung gaano na karami ang iyong natutuhan.</p><button>Hamunin ang sarili →</button>
+    </article>
+  </div>
+</section>
+
+<section id="wika" class="section dark-section">
+  <div class="section-heading light">
+    <span class="kicker">MISSION 01 • WIKA LAB</span>
+    <h2>Salita Detective</h2>
+    <p>Ang salita ay may gamit. Hanapin ang kilos, kaparehong kahulugan, at kasalungat na kahulugan.</p>
+  </div>
+
+  <div class="concept-row">
+    <article class="concept-card">
+      <div class="concept-icon">🏃</div><h3>Pandiwa</h3>
+      <p>Ang <b>pandiwa</b> ay salitang nagsasaad ng <b>kilos o galaw</b>.</p>
+      <div class="examples"><span>tumakbo</span><span>sumulat</span><span>kumain</span><span>nagbasa</span></div>
+      <p class="tip">Tip ni Teacher Ed: Tanungin, <b>“Ano ang ginagawa?”</b></p>
+    </article>
+    <article class="concept-card">
+      <div class="concept-icon">🤝</div><h3>Magkasingkahulugan</h3>
+      <p>Mga salitang <b>magkapareho o halos magkapareho ang kahulugan.</b></p>
+      <div class="examples"><span>masaya — maligaya</span><span>mabilis — matulin</span></div>
+    </article>
+    <article class="concept-card">
+      <div class="concept-icon">↔️</div><h3>Magkasalungat</h3>
+      <p>Mga salitang <b>magkabaligtad ang kahulugan.</b></p>
+      <div class="examples"><span>mataas — mababa</span><span>mabuti — masama</span></div>
+    </article>
+  </div>
+
+  <div class="mini-game">
+    <div class="game-head"><span>🔎 QUICK SCAN</span><b id="wordScore">0 / 6</b></div>
+    <h3 id="wordQuestion">Alin ang pandiwa?</h3>
+    <div id="wordChoices" class="choice-grid"></div>
+    <p id="wordFeedback" class="feedback"></p>
+    <button class="next-btn" id="wordNext" hidden>Susunod →</button>
+  </div>
+</section>
+
+<section id="teksto" class="section">
+  <div class="section-heading">
+    <span class="kicker">MISSION 02 • TEKSTO DETECTIVE</span>
+    <h2>Alamin ang Iba't Ibang Teksto</h2>
+    <p>Basahin ang layunin ng bawat teksto. Isipin: <b>“Ano ang nais nitong ipaalam sa akin?”</b></p>
+  </div>
+  <div class="text-type-grid">
+    <article class="text-type"><div>📰</div><h3>Impormatibong Teksto</h3><p>Nagbibigay ng malinaw na impormasyon, paliwanag o kaalaman tungkol sa isang paksa.</p><span>Layunin: <b>Magbigay-kaalaman</b></span></article>
+    <article class="text-type"><div>📢</div><h3>Talastas</h3><p>Isang pahayag o impormasyon na ipinababatid sa mga tao tungkol sa isang mahalagang bagay.</p><span>Tanong: <b>Ano ang ipinababatid?</b></span></article>
+    <article class="text-type"><div>⚠️</div><h3>Babala</h3><p>Nagbibigay ng paalala tungkol sa posibleng panganib o bagay na dapat iwasan.</p><span>Tanong: <b>Ano ang dapat ingatan?</b></span></article>
+    <article class="text-type"><div>🌦️</div><h3>Ulat-Panahon</h3><p>Naglalahad ng kalagayan ng panahon tulad ng ulan, init, hangin o bagyo.</p><span>Tanong: <b>Ano ang lagay ng panahon?</b></span></article>
+    <article class="text-type"><div>🌳</div><h3>Ulat-Pangkalikasan</h3><p>Nagbibigay ng impormasyon tungkol sa kapaligiran, likas-yaman at mga pangyayaring nakaaapekto rito.</p><span>Tanong: <b>Ano ang nangyayari sa kalikasan?</b></span></article>
+  </div>
+
+  <div class="reader">
+    <div class="reader-label">📚 BASAHIN AT MAG-ISIP</div>
+    <h3>Maikling Ulat: “Mahalagang Wika sa Paaralan”</h3>
+    <p>Sa paaralan, ginagamit ng mga mag-aaral ang wikang Filipino upang magbahagi ng ideya, magtanong, makinig, at makipagtulungan. Sa paggamit ng wikang nauunawaan ng marami, mas nagiging madali ang pagbabahagi ng kaalaman at pagbuo ng pagkakaunawaan.</p>
+    <div class="detective-questions">
+      <button class="detect" data-answer="paksa">🔎 Ano ang <b>paksa</b>?</button>
+      <button class="detect" data-answer="main">💡 Ano ang <b>pangunahing ideya</b>?</button>
+      <button class="detect" data-answer="support">🧩 Ano ang <b>sumusuportang ideya</b>?</button>
+    </div>
+    <div id="readerAnswer" class="answer-box">Pumili ng isang tanong upang ipakita ang clue.</div>
+  </div>
+</section>
+
+<section id="info" class="section pastel">
+  <div class="section-heading">
+    <span class="kicker">MISSION 03 • IDEA HUNTER</span>
+    <h2>Paksa + Pangunahing Ideya + Sumusuportang Ideya</h2>
+    <p>Parang puzzle: kapag pinagsama mo ang mga piraso, makikita mo ang buong mensahe.</p>
+  </div>
+  <div class="idea-board">
+    <div class="idea-card topic"><span>01</span><h3>Paksa</h3><p>Ang <b>pinag-uusapan</b> sa teksto.</p><div class="formula">SINO o ANO ang tinatalakay?</div></div>
+    <div class="idea-card main"><span>02</span><h3>Pangunahing Ideya</h3><p>Ang <b>pinakamahalagang kaisipan</b> tungkol sa paksa.</p><div class="formula">Ano ang gustong sabihin ng teksto?</div></div>
+    <div class="idea-card support"><span>03</span><h3>Sumusuportang Ideya</h3><p>Mga <b>detalye o halimbawa</b> na nagpapatibay sa pangunahing ideya.</p><div class="formula">Anong detalye ang patunay?</div></div>
+  </div>
+  <div class="sorting-game">
+    <h3>🧩 Ayusin ang Ideya</h3>
+    <p>Basahin ang mga pahayag at piliin kung ito ay <b>Paksa</b>, <b>Pangunahing Ideya</b>, o <b>Sumusuportang Ideya</b>.</p>
+    <div id="ideaChoices"></div>
+    <div id="ideaFeedback" class="feedback"></div>
+  </div>
+</section>
+
+<section id="poem" class="section poem-section">
+  <div class="section-heading">
+    <span class="kicker">READING CORNER</span>
+    <h2>“Ang Wika ng Kabataan”</h2>
+    <p>ni <b>Patrocino V. Villafuerte</b></p>
+  </div>
+  <div class="poem-layout">
+    <div class="poem-art"><div class="book">📖</div><div class="quote">“Mga kabataan, ang totoo, ako ay ikaw…”</div><small>Maikling sipi lamang. Basahin ang buong akda mula sa lehitimong kopya na gamit ng inyong klase.</small></div>
+    <div class="poem-guide">
+      <h3>🧠 Gabay sa Pagbasa</h3>
+      <p>Sa akda, mahalagang pag-isipan ang ugnayan ng <b>wika, kabataan, pagkakakilanlan, at pagbabago ng panahon.</b></p>
+      <div class="guide-item"><b>1. Sino?</b><span>Kanino nakatuon ang mensahe?</span></div>
+      <div class="guide-item"><b>2. Ano?</b><span>Ano ang mahalagang mensahe tungkol sa wika?</span></div>
+      <div class="guide-item"><b>3. Bakit?</b><span>Bakit mahalagang pahalagahan at gamitin nang wasto ang wika?</span></div>
+      <div class="guide-item"><b>4. Paano?</b><span>Paano maipakikita ng kabataan ang pagpapahalaga sa wikang Filipino?</span></div>
+      <div class="teacher-note"><b>Para kay Teacher Ed:</b> Maaari mong ilagay sa folder ang legal/authorized copy ng buong tula at gamitin ito bilang reading source sa klase. Ang website na ito ay may gabay at pagsusuri, hindi buong reproduction ng tula.</div>
+    </div>
+  </div>
+</section>
+
+<section id="challenge" class="section challenge-section">
+  <div class="section-heading light">
+    <span class="kicker">FINAL MISSION</span>
+    <h2>🇵🇭 Hamón: Tagapangalaga ng Wika</h2>
+    <p>8 tanong. Piliin ang pinakamainam na sagot. Kaya mo ito!</p>
+  </div>
+  <div class="quiz-box">
+    <div class="quiz-top"><span id="qNum">1 / 8</span><div class="progress"><i id="qProgress"></i></div><b id="qScore">0</b></div>
+    <h3 id="qText"></h3>
+    <div id="qChoices" class="quiz-choices"></div>
+    <div id="qFeedback" class="feedback"></div>
+    <button id="qNext" class="next-btn" hidden>Susunod na Tanong →</button>
+  </div>
+  <div id="result" class="result-card" hidden>
+    <div class="trophy">🏆</div><h2>Natapos mo ang Hamón!</h2><p>Ang iyong iskor ay</p><strong id="finalScore">0 / 8</strong><p id="resultMessage"></p>
+    <button class="primary" id="restart">Ulitin ang Hamón</button>
+  </div>
+</section>
+
+<section class="section reflection">
+  <div class="section-heading"><span class="kicker">MY VOICE</span><h2>Ikaw Naman!</h2><p>Tapusin ang pangungusap. Ang iyong sagot ay para sa iyo at sa iyong guro.</p></div>
+  <div class="reflection-box">
+    <label>Ako ay nagpapahalaga sa wikang Filipino dahil…</label>
+    <textarea id="reflection" placeholder="Isulat ang iyong sagot dito..."></textarea>
+    <button class="primary" id="saveReflection">I-save ang Aking Sagot</button>
+    <p id="savedMsg"></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div><b>TEACHER ED</b> • Filipino 3 Interactive Learning Hub</div>
+  <div>Wika • Kaalaman • Pagmamahal sa Pilipinas 🇵🇭</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
